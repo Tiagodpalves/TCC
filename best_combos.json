@@ -1,0 +1,36 @@
+[
+  {
+    "new_track_thresh": 0.6,
+    "track_high_thresh": 0.4,
+    "match_thresh": 0.9,
+    "track_buffer": 120,
+    "init_iou_suppress": 0.5
+  },
+  {
+    "new_track_thresh": 0.6,
+    "match_thresh": 0.9,
+    "track_buffer": 120
+  },
+  {
+    "new_track_thresh": 0.6,
+    "track_high_thresh": 0.4,
+    "match_thresh": 0.9
+  },
+  {
+    "new_track_thresh": 0.5,
+    "track_high_thresh": 0.4,
+    "match_thresh": 0.9,
+    "track_buffer": 120
+  },
+  {
+    "new_track_thresh": 0.6,
+    "match_thresh": 0.9,
+    "init_iou_suppress": 0.5
+  },
+  {
+    "new_track_thresh": 0.6,
+    "track_high_thresh": 0.25,
+    "match_thresh": 0.9,
+    "track_buffer": 90
+  }
+]
